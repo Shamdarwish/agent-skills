@@ -1,0 +1,21 @@
+{
+  "name": "shamdarwish-skills",
+  "owner": {
+    "name": "Shamdarwish"
+  },
+  "metadata": {
+    "description": "Sham Darwish's Agent Skills for Claude",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "roll-dice",
+      "description": "Roll dice with a real random number generator, including notation like 2d6+3",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./.agents/skills/roll-dice"
+      ]
+    }
+  ]
+}
